@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:7c2d12,100:ea580c&height=420&section=header&text=V%20Hari&fontSize=76&fontColor=ffffff&fontAlignY=36&desc=Java%20Full-Stack%20Developer&descAlignY=56&descSize=28&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:7c2d12,100:ea580c&height=200&section=header&text=V%20Hari&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Java%20Full-Stack%20Developer&descAlignY=66&descSize=22&animation=fadeIn" width="100%" />
 
-<a href="https://github.com/VHari163"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=750&height=50&lines=Java+%7C+JavaScript+%7C+React+%7C+Node.js+%7C+MySQL;Building+full-stack+projects;Learning+from+mistakes+%F0%9F%9A%80" alt="Typing animation" /></a>
-
-<br/>
+<a href="https://github.com/VHari163"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=700&height=40&lines=Java+%7C+JavaScript+%7C+React+%7C+Node.js+%7C+MySQL;Building+full-stack+projects;Learning+from+mistakes+%F0%9F%9A%80" alt="Typing animation" /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ea580c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vhari163.github.io/Protfolio/)
 [![Email](https://img.shields.io/badge/Email-b45309?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinayakav820@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VHari163)
-
-<br/>
 
 **Aspiring Java Full-Stack Developer** building web applications end to end, from backend logic and databases to responsive React frontends.
 
