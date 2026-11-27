@@ -44,7 +44,7 @@ Aspiring **Full-Stack Developer** with a strong focus on **Java**. I build web a
 
 **Tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,idea,vscode,postman&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)
 
 ---
 
@@ -52,9 +52,10 @@ Aspiring **Full-Stack Developer** with a strong focus on **Java**. I build web a
 
 | Project | Description | Tech |
 |---|---|---|
+| [**Portfolio**](https://vhari163.github.io/Protfolio/) | Personal portfolio website | `HTML` `CSS` `JavaScript` |
 | [**java-boot-strap**](https://github.com/VHari163/java-boot-strap) | Java project foundation and starter setup | `Java` |
 | [**College Fee Model**](https://github.com/VHari163/College-fee-model) | Team-built college fee management system | `JavaScript` |
-| [**Portfolio**](https://vhari163.github.io/Protfolio/) | Personal portfolio website | `HTML` `CSS` `JavaScript` |
+
 
 ---
 
