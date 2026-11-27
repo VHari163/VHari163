@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:7c2d12,100:ea580c&height=230&section=header&text=V%20Hari&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Java%20Developer&descAlignY=62&descSize=22&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:7c2d12,100:ea580c&height=420&section=header&text=V%20Hari&fontSize=76&fontColor=ffffff&fontAlignY=36&desc=Java%20Full-Stack%20Developer&descAlignY=56&descSize=28&animation=twinkling" width="100%" />
 
-<a href="https://github.com/VHari163"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=700&height=40&lines=Java+%7C+MySQL+%7C+JavaScript+%7C+React+%7C+Node.js;Building+full-stack+projects;Learning+in+public+%F0%9F%9A%80" alt="Typing animation" /></a>
+<a href="https://github.com/VHari163"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=750&height=50&lines=Java+%7C+JavaScript+%7C+React+%7C+Node.js+%7C+MySQL;Building+full-stack+projects;Learning+from+mistakes+%F0%9F%9A%80" alt="Typing animation" /></a>
 
 <br/>
 
@@ -10,13 +10,17 @@
 [![Email](https://img.shields.io/badge/Email-b45309?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinayakav820@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VHari163)
 
+<br/>
+
+**Aspiring Java Full-Stack Developer** building web applications end to end, from backend logic and databases to responsive React frontends.
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Aspiring **Full-Stack Developer** with a strong focus on **Java**. I build web applications end to end: backend logic, relational databases, and responsive React frontends. I care about clean code, solid fundamentals, and shipping real projects.
+I'm a fresher focused on **Java full-stack development**. I care about clean code, solid fundamentals, and shipping real projects that I can explain and demo.
 
 | | |
 |---|---|
@@ -44,7 +48,7 @@ Aspiring **Full-Stack Developer** with a strong focus on **Java**. I build web a
 
 **Tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,idea,vscode,postman&theme=dark)
 
 ---
 
@@ -52,10 +56,9 @@ Aspiring **Full-Stack Developer** with a strong focus on **Java**. I build web a
 
 | Project | Description | Tech |
 |---|---|---|
-| [**Portfolio**](https://vhari163.github.io/Protfolio/) | Personal portfolio website | `HTML` `CSS` `JavaScript` |
 | [**java-boot-strap**](https://github.com/VHari163/java-boot-strap) | Java project foundation and starter setup | `Java` |
 | [**College Fee Model**](https://github.com/VHari163/College-fee-model) | Team-built college fee management system | `JavaScript` |
-
+| [**Portfolio**](https://vhari163.github.io/Protfolio/) | Personal portfolio website | `HTML` `CSS` `JavaScript` |
 
 ---
 
