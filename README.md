@@ -4,7 +4,7 @@
 
 <a href="https://github.com/VHari163"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=700&height=40&lines=Java+%7C+JavaScript+%7C+React+%7C+Node.js+%7C+MySQL;Building+full-stack+projects;Learning+from+mistakes+%F0%9F%9A%80" alt="Typing animation" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ea580c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vhari163.github.io/Protfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ea580c?style=for-the-badge&logo=googlechrome&logoColor=white)](vhari163.github.io)
 [![Email](https://img.shields.io/badge/Email-b45309?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinayakav820@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VHari163)
 
