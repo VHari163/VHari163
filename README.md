@@ -83,7 +83,7 @@ I'm a fresher focused on **Java full-stack development**. I care about clean cod
  
 <br/><br/>
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VHari163&bg_color=0d1117&color=fb923c&line=ea580c&point=ffffff&area=true&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
+<img src="./profile/activity.svg" width="100%" alt="Contribution Activity Graph" />
  
 </div>
  
